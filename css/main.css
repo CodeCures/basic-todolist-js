@@ -1,0 +1,14 @@
+.todo-list {
+    width: 600px;
+    margin: auto;
+}
+
+.item {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+.completed > * {
+    text-decoration: line-through;
+}
